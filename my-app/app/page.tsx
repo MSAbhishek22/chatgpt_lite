@@ -17,6 +17,11 @@ export default function Home() {
           <p className="mt-2 text-sm">
             <a href="#chat" className="font-medium underline underline-offset-4">↓ Start chatting below</a>
           </p>
+          <p className="mt-2 max-w-xl text-xs text-muted-foreground">
+            Honest limits: answers come from Google&apos;s Gemini (gemini-2.0-flash) through this
+            site&apos;s own server key — if that key is missing or out of quota, the chat cannot
+            answer. Threads are kept in this browser only; there is no account and no server copy.
+          </p>
         </div>
         <Hero3D />
       </header>
