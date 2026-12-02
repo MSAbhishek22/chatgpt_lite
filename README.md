@@ -6,6 +6,14 @@
 
 🔗 **https://chatgpt-lite22.vercel.app/** — live and loading (verified 18 Nov 2026).
 
+## 📋 Submission Information
+
+- **🌐 Live Web App** — https://chatgpt-lite22.vercel.app/ (the chat is the first screen; no sign-in)
+- **📊 Evidence page** — https://chatgpt-lite22.vercel.app/about — one conversation walked end to end in 4 captioned screens, the results counted from the shipped code, and the honest limits
+- **🖋️ Text Description** — A mini ChatGPT you can run yourself: a thread-based chat UI (assistant-ui) whose single API route streams answers from Google's Gemini (gemini-2.0-flash) through the site's own server key.
+- **Problem Solved** — A self-hostable, no-account chat window: open the link and type. Threads hold for the length of a visit; there is no server copy of anything.
+- **⚠️ Current state (checked 2 Dec 2026)** — The live server currently returns an error for every question (5 of 5 test questions; the route masks the reason — key missing, quota, or model unreachable). The evidence page shows the walk exactly as it happened, empty turn included. Threads also do not survive a page reload; both limits are stated in full on the evidence page.
+
 ## What it does
 
 - **Chat with an AI assistant in real time** — ask questions, get answers, keep the conversation going.
